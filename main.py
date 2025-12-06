@@ -9,7 +9,7 @@ def hello_world():
 
 @app.route("/random_fact")
 def random_fact():
-    return f'<p>{random.choice(facts_list)}</p> <a href="/">Вернутся обратно.</a>'
+    return f'<p>{random.choice(facts_list)}</p> <a href="/">Вернутся обратно.</a> <a href="/random_fact">Обновить страницу.</a>'
 
 @app.route("/secret")
 def secret():
